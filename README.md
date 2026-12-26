@@ -16,6 +16,6 @@ Para atualizar, baixe de novo e instale por cima. Os fechamentos continuam no ap
 
 ## Seus dados
 
-As fotos e os valores ficam somente no seu celular. O aplicativo pede apenas a permissão da câmera.
+As fotos e os valores ficam somente no seu celular, e as fotos são apagadas depois de 7 dias. O aplicativo pede apenas a permissão da câmera.
 
 Desenvolvido por Felipe Maximiano.
