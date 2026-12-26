@@ -4,6 +4,8 @@
 
 Aplicativo que ajuda operadores de caixa a somar os comprovantes da maquininha. Fotografe os papéis e veja o total de débito, crédito, Pix e voucher.
 
+No iPhone ou no computador, use a [versão web](https://fechafacil.flaviofelipemaximiano.workers.dev).
+
 ## Como instalar
 
 1. Toque em **Baixar APK** no celular Android.
